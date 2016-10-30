@@ -13,3 +13,9 @@ All can be installed with `brew`
 ## Mail
 - mutt
 - notmuch
+
+## Utils
+- curl
+- wget
+- jq - JSON manipulation
+- pup - HTML parsing
