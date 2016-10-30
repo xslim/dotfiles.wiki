@@ -8,7 +8,7 @@ All can be installed with `brew`
 
 ## Video
 - mpv - video player (`peerflix -k`)
-- youtube-dl
+- youtube-dl `youtube-dl -o - "http://www.youtube.com/watch?v=BaW_jenozKcj" | vlc -`
 - peerflix
 
 ## Mail
