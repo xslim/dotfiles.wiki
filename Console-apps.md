@@ -25,4 +25,4 @@ All can be installed with `brew`
 - k2pdfopt - edit pdf pages
 
 ## Cloud
-- dbxcli - dropbox cli ?
+- dbxcli - A command line client for Dropbox built using the Go SDK
