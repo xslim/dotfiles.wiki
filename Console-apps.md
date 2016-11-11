@@ -20,3 +20,6 @@ All can be installed with `brew`
 - wget
 - jq - JSON manipulation
 - pup - HTML parsing
+
+## PDF
+- k2pdfopt - edit pdf pages
