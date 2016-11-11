@@ -26,3 +26,6 @@ All can be installed with `brew`
 
 ## Cloud
 - dbxcli - A command line client for Dropbox built using the Go SDK
+
+## Password
+- 1pass - Python 1Password cli
