@@ -6,6 +6,15 @@
 - `ls -l /dev/disk/by-uuid/` - see where the USB is connected (sda1)
 - `sudo dd if=DietPi_RPi-ARMv6-Buster.img of=/dev/sda`
 
+### Fix mount
+
+```
+sed -i 's/SSD\sexfat\snoatime,lazytime/SSD\sexfat\snoatime,uid=dietpi,gid=dietpi,file_mode=0770,dir_mode=0770,lazytime/g' /etc/fstab
+umount /mnt/samba
+mount -a
+ls -al /mnt/samba
+```
+
 ## USB OTG
 - `config.txt` - add `dtoverlay=dwc2`
 - `cmdline.txt` - add `modules-load=dwc2,g_ether` after `rootwait`
