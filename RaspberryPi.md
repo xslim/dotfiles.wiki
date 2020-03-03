@@ -17,9 +17,9 @@
 ```
 ## define static profile
 profile static_eth0
-static ip_address=192.168.0.6/24
-static routers=192.168.0.201
-static domain_name_servers=192.168.0.201
+static ip_address=192.168.0.100/24
+static routers=192.168.0.1
+static domain_name_servers=192.168.0.1
 
 ## fallback to static profile on eth0
 interface eth0
